@@ -47,5 +47,5 @@ JavaScript is a dynamically typed (also called loosely typed) scripting language
 
 4. **Null** : It represents a Null value when Null is assigned to a variable.
 5. **Undefined**: A variable is declared but it is not assigned a value.
-6. **Symbol** :  It returns a unique identifers of  keys to an Object.
+6. **Symbol** :  Symbols are often used as object keys to avoid name clashes.
 7. **Biginit**: It is a new data type , it is used when a integer value is larger than the range supporting by the Number data type.
