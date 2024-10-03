@@ -24,3 +24,22 @@ const z = 3.14;
 **DataTypes**
 
 JavaScript is a dynamically typed (also called loosely typed) scripting language. In JavaScript, variables can receive different data types over time. The latest ECMAScript standard defines eight dataTypes Out of which seven data types are Primitive (predefined) and one complex or Non-Primitive.
+
+**1. Primitive Data Types**
+
+* Number
+* String
+* Boolean
+* Null
+* Undefined
+* Symbol
+* BigInt
+
+**2. Non-Primitive**
+
+* Object
+
+4. **Null** : It represents a Null value when Null is assigned to a variable.
+5. **Undefined**: A variable is declared but it is not assigned a value.
+6. **Symbol** :  It returns a unique identifers of  keys to an Object.
+7. **Biginit**: It is a new data type , it is used when a integer value is larger than the range supporting by the Number data type.
