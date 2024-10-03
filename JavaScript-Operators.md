@@ -32,3 +32,7 @@ Used to check or manipulate data types.
 **8. Spread (...) and Rest (...) Operators**
 
 The spread operator is used to expand an iterable (e.g., array) into individual elements, and the rest operator collects all remaining elements.
+
+![image](https://github.com/user-attachments/assets/6f7b9ae9-bd16-4d9a-96b0-c16681ae7fa2)
+
+These operators allow you to manipulate data, compare values, and control the flow of your JavaScript programs effectively.
