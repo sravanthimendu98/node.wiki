@@ -48,6 +48,11 @@ Functions allow you to create reusable blocks of code and control how and when t
 
 **5. Try...Catch (Exception Handling)** 
 
+Used to handle errors in a controlled way.
+
+![image](https://github.com/user-attachments/assets/93ea3af9-0dc9-4180-95ea-c135649c18e3)
+
+
 
 
 
