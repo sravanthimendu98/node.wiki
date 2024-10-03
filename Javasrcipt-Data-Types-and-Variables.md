@@ -1,3 +1,9 @@
+**Declaring variables with var, let, and const:**
+
+* **var**: Has function scope and can be re-declared/updated. 
+* **let**: Has block scope and can be updated but not re-declared within the same scope. 
+* **const**: Has block scope and cannot be re-assigned or re-declared.
+
 **Variables**
 
 In JavaScript, Variables are used to store and manage data. They are created using the **var, let,** or **const** keyword.
