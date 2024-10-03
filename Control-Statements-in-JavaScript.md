@@ -16,4 +16,20 @@ These are used to perform different actions based on different conditions.
 
 **switch statement:**
 
+![image](https://github.com/user-attachments/assets/d01c8396-a03b-4bb7-860c-d1cf35b1c0fb)
+
+**2. Loops**
+
+Loops are used to repeatedly run a block of code as long as a specified condition is true.
+
+![image](https://github.com/user-attachments/assets/556a6608-36c9-48bd-8a5f-9305c793ea56)
+
+![image](https://github.com/user-attachments/assets/049f4019-0f0f-400e-865c-84a28e9bc603)
+
+![image](https://github.com/user-attachments/assets/f56c6d39-f66f-4b3a-acd4-3c5f80472d10)
+
+
+
+
+
 
