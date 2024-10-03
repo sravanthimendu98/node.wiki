@@ -52,6 +52,11 @@ Used to handle errors in a controlled way.
 
 ![image](https://github.com/user-attachments/assets/93ea3af9-0dc9-4180-95ea-c135649c18e3)
 
+**Ternary Operator (Conditional Operator)**
+
+![image](https://github.com/user-attachments/assets/9a8e1d7a-d0d8-4960-9fa6-5f46fab883e2)
+
+
 
 
 
