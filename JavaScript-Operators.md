@@ -15,6 +15,36 @@ There are following types of operators in JavaScript.
 * Type Operators
 * Spread (...) and Rest (...) Operators
 
+**1. Arithmetic Operators**
+
+These are used to perform mathematical operations on numbers
+
+![image](https://github.com/user-attachments/assets/426bb1ac-32a4-4e77-8976-a9d6d2abbdc6)
+
+**2. Comparison Operators**
+
+These are used to compare two values and return true or false
+
+![image](https://github.com/user-attachments/assets/c3c90638-0242-45f1-9fcb-47259f06a067)
+
+**3. Bitwise Operators**
+
+These operate on the binary representation of numbers.
+
+![image](https://github.com/user-attachments/assets/5d128f7d-70d9-43fb-b6ca-621034fb653b)
+
+**4. Logical Operators**
+
+Used to perform logical operations and return a boolean result.
+
+![image](https://github.com/user-attachments/assets/ad971171-cbef-4b73-ad4b-2fe4118e395b)
+
+**5 . Assignment Operators**
+
+These assign values to variables
+
+![image](https://github.com/user-attachments/assets/e653b60b-3999-451a-943f-122650c54036)
+
 **6. Ternary (Conditional) Operator** : A shorthand for the if...else statement.
 
 **Syntax**: condition ? expressionIfTrue : expressionIfFalse;
