@@ -8,4 +8,7 @@
 * Arrow Functions
 * Anonymous Functions
 
+**1. Function Declaration**
+A Function Declaration starts with the function keyword, followed by the function name and any parameters the function needs.
+
 
