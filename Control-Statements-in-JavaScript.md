@@ -28,6 +28,31 @@ Loops are used to repeatedly run a block of code as long as a specified conditio
 
 ![image](https://github.com/user-attachments/assets/f56c6d39-f66f-4b3a-acd4-3c5f80472d10)
 
+**3. Control Flow Modifiers**
+
+These are used to alter the normal flow of loops or conditionals.
+
+**break**: Terminates the loop or switch statement.
+
+![image](https://github.com/user-attachments/assets/6041eb0c-a88b-4e8b-beaf-954cf0075e5d)
+
+**continue**: Skips the current iteration and moves to the next one.
+
+![image](https://github.com/user-attachments/assets/049b42e0-ec38-4464-83da-01b1ca9a1a7b)
+
+**4. Function Calls**
+
+Functions allow you to create reusable blocks of code and control how and when they are executed.
+
+![image](https://github.com/user-attachments/assets/4c8f0850-b594-48b9-bd60-206e793c00f2)
+
+**5. Try...Catch (Exception Handling)** 
+
+
+
+
+
+
 
 
 
