@@ -21,5 +21,11 @@ Arrow Functions were introduced in ES6 (a newer version of JavaScript). They pro
 
 ![image](https://github.com/user-attachments/assets/374dbd14-59aa-4dc0-9050-78a56a356767)
 
+**4. An anonymous function**
+A function that does not have a name. Unlike named functions, which are declared with a name for easy reference, anonymous functions are usually created for specific tasks and are often assigned to variables or used as arguments for other functions.
+
+![image](https://github.com/user-attachments/assets/f27b7a23-b80e-4e95-b462-e7f378a8d684)
+
+
 
 
