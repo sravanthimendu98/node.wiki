@@ -13,4 +13,13 @@ https://www.geeksforgeeks.org/different-ways-of-writing-functions-in-javascipt/
 **1. Function Declaration**
 A Function Declaration starts with the function keyword, followed by the function name and any parameters the function needs.
 
+**2. Function Expression**
+Function Expression is another way to define a function. Here, the function is defined inside a variable, and the function’s value (its returned value) is stored in that variable.
+
+**3. Arrow Functions**
+Arrow Functions were introduced in ES6 (a newer version of JavaScript). They provide a shorter syntax for writing functions. Instead of using the function keyword, you use an arrow (=>).
+
+![image](https://github.com/user-attachments/assets/374dbd14-59aa-4dc0-9050-78a56a356767)
+
+
 
