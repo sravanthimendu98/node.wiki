@@ -46,6 +46,7 @@ You can create arrays using:
 ![image](https://github.com/user-attachments/assets/349f872c-358b-47be-bfa6-965b8af2eae9)
 
 **12. slice() Method :** returns a new array containing a portion of the original array, based on the start and end index provided as arguments. 
+
 ![image](https://github.com/user-attachments/assets/eb583fa9-91f9-4296-a049-db82fc0ceaf6)
 
 **13. some() Method :** checks whether at least one of the elements of the array satisfies the condition checked by the argument function.
