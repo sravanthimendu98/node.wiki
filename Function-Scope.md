@@ -18,3 +18,6 @@ A variable declared inside a function, becomes Function scope var.
 A variable declared outside a function, becomes GLOBAL.
 
 ![image](https://github.com/user-attachments/assets/314b741b-0769-4d43-86c3-ef64d79835fb)
+
+![image](https://github.com/user-attachments/assets/0825b2a6-aeee-4320-9157-6718ad954b00)
+
