@@ -1,0 +1,1 @@
+**Modules** and the **require** function are fundamental concepts that allow you to organize and reuse code across different parts of your application.
