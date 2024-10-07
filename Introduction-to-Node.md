@@ -4,6 +4,7 @@
 * Node.js is free
 * Node.js runs on various platforms (Windows, Linux, Unix, Mac OS X, etc.)
 * Node.js uses JavaScript on the server
+* Node.js uses asynchronous programming!
 
 ### What Can Node.js Do?
 * Node.js can generate dynamic page content
