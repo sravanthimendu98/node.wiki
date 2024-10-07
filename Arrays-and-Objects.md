@@ -49,6 +49,9 @@ You can create arrays using:
 
 ![image](https://github.com/user-attachments/assets/eb583fa9-91f9-4296-a049-db82fc0ceaf6)
 
+* start: Optional. The index at which to begin extraction. If omitted, it defaults to 0.
+* end: Optional. The index before which to end extraction. The element at this index is not included. If omitted, slice() extracts through the end of the array.
+
 **13. some() Method :** checks whether at least one of the elements of the array satisfies the condition checked by the argument function.
 
 ![image](https://github.com/user-attachments/assets/f0f82b1e-2f00-4e42-8062-3508314e4733)
