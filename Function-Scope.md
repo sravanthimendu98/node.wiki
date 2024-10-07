@@ -1,5 +1,18 @@
 In JavaScript, function scope refers to the visibility and accessibility of variables and functions declared within a function.
 
-Local Scope (Function Scope) Variables declared inside a function using var, let, or const are scoped to that function. These variables cannot be accessed outside the function.
+JavaScript variables have 3 types of scope:
 
-Global Scope vs. Function Scope Variables declared outside any function are globally scoped, meaning they can be accessed from anywhere in the code, even inside functions.
+* Block scope
+* Function scope
+* Global scope
+
+**Block scope**
+
+A variable declared inside a block, becomes Block scope var.
+Variables declared inside a { } block cannot be accessed from outside the block:
+
+**Function scope Variables**
+A variable declared inside a function, becomes Function scope var.
+
+**Global JavaScript Variables**
+A variable declared outside a function, becomes GLOBAL.
