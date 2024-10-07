@@ -16,3 +16,5 @@ A variable declared inside a function, becomes Function scope var.
 
 **Global JavaScript Variables**
 A variable declared outside a function, becomes GLOBAL.
+
+![image](https://github.com/user-attachments/assets/314b741b-0769-4d43-86c3-ef64d79835fb)
