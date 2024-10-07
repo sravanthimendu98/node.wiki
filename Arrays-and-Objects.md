@@ -39,6 +39,10 @@ You can create arrays using:
 
 **11. splice() Method :** is used to Insert and Remove elements in between the Array. 
 
+* start: The index at which to begin changing the array.
+* deleteCount: The number of elements to remove from the array. If set to 0, no elements are removed.
+* item1, item2, ...: Optional. Elements to add to the array, starting at the start index.
+
 ![image](https://github.com/user-attachments/assets/349f872c-358b-47be-bfa6-965b8af2eae9)
 
 **12. slice() Method :** returns a new array containing a portion of the original array, based on the start and end index provided as arguments. 
