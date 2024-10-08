@@ -18,3 +18,5 @@ By default, module.exports is an empty object {}, which you can modify to export
 The require function is used to import modules into your current file. When you require a module, Node.js will execute the module’s code and return the module.exports object.
 
 You can import local files (using relative paths like ./myModule) or built-in Node.js modules (like fs or path) and installed npm packages.
+
+![image](https://github.com/user-attachments/assets/d8ae1fd8-aa60-450d-bba6-7670a1bc5d1d)
