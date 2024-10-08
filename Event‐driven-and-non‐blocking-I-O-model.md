@@ -12,3 +12,9 @@ In synchronous programming, I/O operations like reading from a file or making a 
 Non-blocking I/O allows Node.js to initiate an I/O operation and continue executing other code while waiting for the I/O operation to finish. When the operation is complete, Node.js processes the result by calling a callback function.
 
 This non-blocking behavior is achieved through asynchronous programming, using callbacks, promises, or async/await syntax.
+
+**3. Single-Threaded Event Loop**
+
+Although Node.js operates in a single-threaded environment, it can handle multiple operations concurrently due to its event loop.
+
+The event loop checks the event queue for pending callbacks and executes them. For I/O tasks, Node.js relies on the libuv library, which offloads blocking I/O tasks to background threads in a thread pool, allowing the main thread to stay non-blocked.
