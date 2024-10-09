@@ -6,15 +6,15 @@ JavaScript variables have 3 types of scope:
 * Function scope
 * Global scope
 
-**Block scope**
+### **Block scope Varaibles**
 
 A variable declared inside a block, becomes Block scope var.
 Variables declared inside a { } block cannot be accessed from outside the block:
 
-**Function scope Variables**
+### **Function scope Variables**
 A variable declared inside a function, becomes Function scope var.
 
-**Global JavaScript Variables**
+### **Global JavaScript Variables**
 A variable declared outside a function, becomes GLOBAL.
 
 ![image](https://github.com/user-attachments/assets/314b741b-0769-4d43-86c3-ef64d79835fb)
