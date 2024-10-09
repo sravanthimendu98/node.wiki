@@ -48,5 +48,12 @@ Some callbacks are designed to handle errors, often by following a pattern where
 ![image](https://github.com/user-attachments/assets/8cd956e6-c9b2-4f75-a20e-a25dbb6c4252)
 
 ### Promises
+In JavaScript, promises are a way to handle asynchronous operations. Promises help you write cleaner and more manageable asynchronous code compared to callbacks, which can lead to issues like callback hell.
+
+**A promise can be in one of three states:**
+
+Pending: The initial state, neither fulfilled nor rejected.
+Fulfilled: The operation completed successfully.
+Rejected: The operation failed.
 
 
