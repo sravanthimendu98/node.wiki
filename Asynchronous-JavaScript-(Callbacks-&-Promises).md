@@ -58,4 +58,19 @@ Fulfilled: The operation completed successfully.
 
 Rejected: The operation failed.
 
+### Creating a Promise
+To create a promise, use the Promise constructor, which takes a function called the executor. The executor function has two arguments, resolve and reject:
+
+**resolve:** Call this function when the asynchronous operation completes successfully.
+
+**reject:** Call this function when the asynchronous operation fails.
+
+![image](https://github.com/user-attachments/assets/faf7ff06-089b-4685-adf5-0499df788233)
+
+### Chaining Promises
+Promises can be chained to handle sequences of asynchronous operations. Each .then() returns a new promise, allowing chaining:
+
+![image](https://github.com/user-attachments/assets/7ad7f8da-e0a8-4602-8c82-b20cbade395f)
+
+
 
