@@ -95,6 +95,12 @@ The .finally() method is called after a promise is settled, regardless of its re
 
 Promises simplify handling asynchronous operations and improve code readability and maintainability, especially when dealing with sequences of async tasks.
 
+### Async/await
+In JavaScript, async/await is a syntax for handling asynchronous operations, making the code more readable and easier to understand than using .then() and .catch() with promises. async and await allow you to work with asynchronous code.
+
+![image](https://github.com/user-attachments/assets/9358732b-33ee-4359-b0a0-26827b4b4497)
+
+
 
 
 
