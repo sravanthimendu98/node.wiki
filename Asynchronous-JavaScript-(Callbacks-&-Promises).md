@@ -82,5 +82,13 @@ The .finally() method is called after a promise is settled, regardless of its re
 
 ![image](https://github.com/user-attachments/assets/7ad7f8da-e0a8-4602-8c82-b20cbade395f)
 
+### Promise.all(), Promise.race(), and Promise.allSettled()
+* Promise.all(): Takes an array of promises and resolves when all promises resolve, or rejects if any promise rejects.
+* Promise.race(): Resolves or rejects as soon as one of the promises resolves or rejects.
+* Promise.allSettled(): Waits for all promises to settle, regardless of outcome, and returns an array of results for each promise.
+
+![image](https://github.com/user-attachments/assets/5e26c302-a17c-4804-a941-3a87ad200a83)
+
+
 
 
