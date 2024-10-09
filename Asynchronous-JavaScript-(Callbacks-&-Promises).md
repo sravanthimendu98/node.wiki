@@ -91,7 +91,7 @@ The .finally() method is called after a promise is settled, regardless of its re
 
 ### Simulating an API Request with Promises
 
-![image](https://github.com/user-attachments/assets/c684fb20-4286-4b18-be42-1cd02486041d)
+![image](https://github.com/user-attachments/assets/0c53e793-fa5f-4ba6-907f-67edecc01dc5)
 
 Promises simplify handling asynchronous operations and improve code readability and maintainability, especially when dealing with sequences of async tasks.
 
