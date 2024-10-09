@@ -100,6 +100,11 @@ In JavaScript, async/await is a syntax for handling asynchronous operations, mak
 
 ![image](https://github.com/user-attachments/assets/9358732b-33ee-4359-b0a0-26827b4b4497)
 
+### Benefits of Using async/await
+* **Readability:** It makes asynchronous code look more like synchronous code, making it easier to follow.
+* **Error Handling:** You can use try...catch blocks to handle errors, which is often simpler than chaining .catch() with promises.
+* **Avoids Callback Hell:** No need for nested .then() chains, reducing the complexity of handling multiple asynchronous operations in sequence.
+
 
 
 
