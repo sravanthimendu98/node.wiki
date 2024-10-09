@@ -47,4 +47,6 @@ Some callbacks are designed to handle errors, often by following a pattern where
 
 ![image](https://github.com/user-attachments/assets/8cd956e6-c9b2-4f75-a20e-a25dbb6c4252)
 
+### Promises
+
 
