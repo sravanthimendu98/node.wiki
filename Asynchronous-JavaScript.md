@@ -53,7 +53,9 @@ In JavaScript, promises are a way to handle asynchronous operations. Promises he
 **A promise can be in one of three states:**
 
 Pending: The initial state, neither fulfilled nor rejected.
+
 Fulfilled: The operation completed successfully.
+
 Rejected: The operation failed.
 
 
