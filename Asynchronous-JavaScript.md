@@ -26,3 +26,19 @@ Anonymous functions are functions that are not named and are often used as callb
 **5. Closure:**
 
 A closure is a function that has access to variables in its outer scope, even after the outer function has returned. This allows the callback function to access variables and information from the main function, even after the main function has completed its execution.
+
+### 1. Basic Callback Function
+A callback is simply a function passed to another function and then called once that function has completed.
+
+![image](https://github.com/user-attachments/assets/744b1161-2c55-4b7e-b96f-d8df857c5f74)
+
+### 2. Anonymous Callback Functions
+Instead of defining a separate named function, you can also pass an anonymous function as a callback:
+
+![image](https://github.com/user-attachments/assets/ace7a36f-33b2-4f1b-8575-4ab7dca8d94b)
+
+### 3. Using Callbacks in Asynchronous Code
+Callbacks are often used in asynchronous operations, like loading data from an API or performing a setTimeout:
+
+![image](https://github.com/user-attachments/assets/d3e9580d-d4a7-4c99-9cbc-9d1d32db45b5)
+
