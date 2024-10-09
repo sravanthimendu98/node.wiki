@@ -42,3 +42,9 @@ Callbacks are often used in asynchronous operations, like loading data from an A
 
 ![image](https://github.com/user-attachments/assets/d3e9580d-d4a7-4c99-9cbc-9d1d32db45b5)
 
+### 4. Handling Errors with Callbacks
+Some callbacks are designed to handle errors, often by following a pattern where the first argument represents an error (if any), and subsequent arguments represent results.
+
+![image](https://github.com/user-attachments/assets/8cd956e6-c9b2-4f75-a20e-a25dbb6c4252)
+
+
