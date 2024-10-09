@@ -65,10 +65,20 @@ To create a promise, use the Promise constructor, which takes a function called 
 
 **reject:** Call this function when the asynchronous operation fails.
 
-![image](https://github.com/user-attachments/assets/faf7ff06-089b-4685-adf5-0499df788233)
+![image](https://github.com/user-attachments/assets/6cf1f617-6ab9-4846-80f8-4dd4663749c2)
 
-### Chaining Promises
-Promises can be chained to handle sequences of asynchronous operations. Each .then() returns a new promise, allowing chaining:
+**Using .then() and .catch() with Promises**
+
+You can handle the result of a promise using .then() for success and .catch() for failure.
+
+![image](https://github.com/user-attachments/assets/39874d44-3552-4f78-9ea4-99500724a8d1)
+
+
+### Chaining Promises with Finally()
+Promises can be chained to handle sequences of asynchronous operations. Each .then() returns a new promise
+
+**Using .finally()**
+The .finally() method is called after a promise is settled, regardless of its result. It is often used for cleanup actions.
 
 ![image](https://github.com/user-attachments/assets/7ad7f8da-e0a8-4602-8c82-b20cbade395f)
 
