@@ -62,6 +62,11 @@ You can create arrays using:
 
 **16. reverse() method :** is used to reverse the order of elements in an array.
 
+###  Purpose and Usage of splice/slice:
+**splice():** Used to add, remove, or replace elements in an array. It modifies the original array.
+
+**slice():** Used to create a new array by extracting a portion of an existing array. It does not modify the original array.
+
 
 
 
